@@ -45,7 +45,7 @@ Persona que deberá solventar la incidencia. El equipo discutirá quien debe de 
 Para cerrar una incidencia ya creada habrá que cumplimetar el documento con los campos **fecha de cierre**y **resolución**. Una vez hecho esto se notificará al equipo y este validará la solución dada. En caso de que quede conforme, será archivada y los cambios añadidos al trabajo conjunto. Una descripción de dichos campos:
 
 ### Fecha de cierre:
-Fecha en la que se archiva la incidencia, estando esta arreglada y verificada o por el contrario ignorada.
+Fecha en la que se archiva la incidencia, estando esta ya revisada por el grupo y siendo este conforme,
 
 ### Resolución:
 Solución propuesta por la persona asignada. Esta solución puede ser desde la creación de cambios en el proyecto hasta la decisión de no modificar nada, ya sea por falta de tiempo o herramientas para ello. Toda resolución deberá ser revisada por el equipo antes de ser archivada.
