@@ -3,22 +3,22 @@ El procedimiento de gestion de incidencias permite recoger informacion sobre una
 ## Para crear una incidencia:
 Para crear una incidencia se deberá cumplimentar el documento asociado. En dicho documento habrá que poner en un primer momento un **identificador** de la incidencia, la **fecha de creación**, el **tipo** y el **impacto**. Además de esto habrá que añadir una **descripción **de la incidencia y, si fuera necesario, una **asignación**. Cada uno de los campos a rellenar tendrán como parámetros:
 
-# Identificador:
+### Identificador:
 Un nombre que permita identificar la secuencia, seguido en caso de que sea necesario de el ID y el _milestone_ donde afecte dicha incidencia.
 
-# Fecha de creación:
+### Fecha de creación:
 Fecha en la que se crea dicha incidencia.
 
-# Tipo
+### Tipo
 Identificador que permite conocer si dicha incidencia de debe a una nueva funcionalidad (**feature**), un error a solventar (**bug**) o es un agente externo (**external**). Una breve descripción de cada uno:
 
--Feature: implica una nueva funcionalidad. Dicha funcionalidad debe ser revisada en una reunión oficial dejando en el acta de dicha reunión la resolucion que ha dado el equipo sobre si se procederá o no implementarla y a quien asignarla. En caso de que  o haber tiempo suficiente para tratarla en una reunión oficial, se hablará en una extraoficial. 
+-**Feature**: implica una nueva funcionalidad. Dicha funcionalidad debe ser revisada en una reunión oficial dejando en el acta de dicha reunión la resolucion que ha dado el equipo sobre si se procederá o no implementarla y a quien asignarla. En caso de que  o haber tiempo suficiente para tratarla en una reunión oficial, se hablará en una extraoficial. 
 En la descripción de dicha incidencia, se explicará cual es la nueva funcionalidad, el motivo, los cambios a realizar y el módulo que afecta.
--Bug: implica un error en el código. Estos errores deberán ser solucionados de inmediato, por lo que se tratarán de forma extraoficial y se asignarán con rapidez a cualquier miembro del grupo disponible. 
+-**Bug**: implica un error en el código. Estos errores deberán ser solucionados de inmediato, por lo que se tratarán de forma extraoficial y se asignarán con rapidez a cualquier miembro del grupo disponible. 
 En la descripción de dicho bug, se hará una descripción del error, como reproducirlo, el comportamiento esperado, el entorno y cualquier información adicional necesaria.
--External: implica un problema externo a nuestro código. Al depender de sistemas externos, estos pueden no funcionar de la forma adecuada, por lo que el equipo buscará una solución a dichos problemas. Se discutirán en la reuniones oficiales y, en caso de que sean criticos, en extraoficiales, dejando cnstancia de la resolución por parte del equipo en el acta de la reunión. 
+-**External**: implica un problema externo a nuestro código. Al depender de sistemas externos, estos pueden no funcionar de la forma adecuada, por lo que el equipo buscará una solución a dichos problemas. Se discutirán en la reuniones oficiales y, en caso de que sean criticos, en extraoficiales, dejando cnstancia de la resolución por parte del equipo en el acta de la reunión. 
 
-La prioridad de las incidencias será: external, bug, feature; simepre teniendo en cuenta el impacto de dicha incidencia.
+La prioridad de las incidencias será: **external**, **bug**, **feature**; simepre teniendo en cuenta el **impacto **de dicha incidencia.
 
 
 ## Para cerrar una incidencia:
