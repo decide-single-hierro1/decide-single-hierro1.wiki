@@ -1,7 +1,7 @@
 El procedimiento de gestion de incidencias permite recoger informacion sobre una peticion de nueva funcionalidad,para resolver un fallo o cualquier tarea.
 
 ## Para crear una incidencia:
-Para crear una incidencia se deberá cumplimentar el documento asociado. En dicho documento habrá que poner en un primer momento un **identificador** de la incidencia, la **fecha de creación**, el **tipo** y el **impacto**. Además de esto habrá que añadir una **descripción **de la incidencia y, si fuera necesario, una **asignación**. Cada uno de los campos a rellenar tendrán como parámetros:
+Para crear una incidencia se deberá cumplimentar el documento asociado. En dicho documento habrá que poner en un primer momento un **identificador** de la incidencia, la **fecha de creación**, el **tipo**, **creador** y el **impacto**. Además de esto habrá que añadir una **descripción **de la incidencia y, si fuera necesario, una **asignación**. Cada uno de los campos a rellenar tendrán como parámetros:
 
 ### Identificador:
 Un nombre que permita identificar la secuencia, seguido en caso de que sea necesario de el ID y el _milestone_ donde afecte dicha incidencia.
@@ -14,11 +14,27 @@ Identificador que permite conocer si dicha incidencia de debe a una nueva funcio
 
 -**Feature**: implica una nueva funcionalidad. Dicha funcionalidad debe ser revisada en una reunión oficial dejando en el acta de dicha reunión la resolucion que ha dado el equipo sobre si se procederá o no implementarla y a quien asignarla. En caso de que  o haber tiempo suficiente para tratarla en una reunión oficial, se hablará en una extraoficial. 
 En la descripción de dicha incidencia, se explicará cual es la nueva funcionalidad, el motivo, los cambios a realizar y el módulo que afecta.
+
 -**Bug**: implica un error en el código. Estos errores deberán ser solucionados de inmediato, por lo que se tratarán de forma extraoficial y se asignarán con rapidez a cualquier miembro del grupo disponible. 
 En la descripción de dicho bug, se hará una descripción del error, como reproducirlo, el comportamiento esperado, el entorno y cualquier información adicional necesaria.
--**External**: implica un problema externo a nuestro código. Al depender de sistemas externos, estos pueden no funcionar de la forma adecuada, por lo que el equipo buscará una solución a dichos problemas. Se discutirán en la reuniones oficiales y, en caso de que sean criticos, en extraoficiales, dejando cnstancia de la resolución por parte del equipo en el acta de la reunión. 
+
+-**External**: implica un problema externo a nuestro código o documentación. Al depender de sistemas externos, estos pueden no funcionar de la forma adecuada, por lo que el equipo buscará una solución a dichos problemas. Se discutirán en la reuniones oficiales y, en caso de que sean críticos, en extraoficiales, dejando cnstancia de la resolución por parte del equipo en el acta de la reunión. 
 
 La prioridad de las incidencias será: **external**, **bug**, **feature**; simepre teniendo en cuenta el **impacto **de dicha incidencia.
+
+### Creador: persona que crea la incidencia.
+
+### Impacto: implica la relevancia de dicha incidencia: La clasificación será:
+
+-**Critical**: incidencias de máxima prioridad. El equipo intentará solventarlas lo antes posible.
+
+-**Medium**: incidencias de medio impacto, deberán resolverse después de cualquier elemento de impacto crítico.
+
+-**Low**: incidencias de bajo impacto, en caso de no afectar de forma importante al trabajo podrán ignorarse. Se solucionarán las últimas.
+
+### Descripción: resumen de dicha incidencia. En caso de que sea una **feature ** deberán incluir además cual es la nueva funcionalidad, el motivo, los cambios a realizar y el módulo que afecta. En caso de **bug** incluirá como reproducirlo, el comportamiento esperado, el entorno y cualquier información adicional necesaria. En caso de **external** se incluirá toda la información importante.
+
+### Asignación: persona que deberá solventar la incidencia. El equipo discutirá quien debe de ser asignado.
 
 
 ## Para cerrar una incidencia:
