@@ -1,7 +1,7 @@
 El procedimiento de gestion de incidencias permite recoger informacion sobre una peticion de nueva funcionalidad,para resolver un fallo o cualquier tarea.
 
 ## Para crear una incidencia:
-Para crear una incidencia se deberá cumplimentar el documento asociado. En dicho documento habrá que poner en un primer momento un **identificador** de la incidencia, la **fecha de creación**, el **tipo**, el **creador** y el **impacto**. Además de esto habrá que añadir una **descripción**de la incidencia y, si fuera necesario, una **asignación**. Cada uno de los campos a rellenar tendrán como parámetros:
+Para crear una incidencia se deberá cumplimentar el documento asociado. En dicho documento habrá que poner en un primer momento un **identificador** de la incidencia, la **fecha de creación**, el **tipo**, el **creador** y el **impacto**. Además de esto habrá que añadir una **descripción** de la incidencia y, si fuera necesario, una **asignación**. Cada uno de los campos a rellenar tendrán como parámetros:
 
 ### Identificador:
 Un nombre que permita identificar la secuencia, seguido en caso de que sea necesario de el ID y el _milestone_ donde afecte dicha incidencia.
