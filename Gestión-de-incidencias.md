@@ -32,7 +32,7 @@ La prioridad de las incidencias será: **external**, **bug**, **feature**; simep
 
 -**Low**: incidencias de bajo impacto, en caso de no afectar de forma importante al trabajo podrán ignorarse. Se solucionarán las últimas.
 
-### Descripción: resumen de dicha incidencia. En caso de que sea una **feature ** deberán incluir además cual es la nueva funcionalidad, el motivo, los cambios a realizar y el módulo que afecta. En caso de **bug** incluirá como reproducirlo, el comportamiento esperado, el entorno y cualquier información adicional necesaria. En caso de **external** se incluirá toda la información importante.
+###Descripción: resumen de dicha incidencia. En caso de que sea una **feature ** deberán incluir además cual es la nueva funcionalidad, el motivo, los cambios a realizar y el módulo que afecta. En caso de **bug** incluirá como reproducirlo, el comportamiento esperado, el entorno y cualquier información adicional necesaria. En caso de **external** se incluirá toda la información importante.
 
 ### Asignación: persona que deberá solventar la incidencia. El equipo discutirá quien debe de ser asignado.
 
