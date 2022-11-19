@@ -1,7 +1,7 @@
-El procedimiento de gestion de incidencias permite recoger informacion sobre una peticion de nueva funcionalidad,para resolver un fallo o cualquier tarea.
+El procedimiento de gestion de incidencias permite recoger información sobre una petición de nueva funcionalidad, para resolver un fallo o cualquier tarea.
 
 ## Para crear una incidencia:
-Para crear una incidencia se deberá cumplimentar el documento asociado. En dicho documento habrá que poner en un primer momento un **identificador** de la incidencia, la **fecha de creación**, el **tipo**, el **creador** y el **impacto**. Además de esto habrá que añadir una **descripción** de la incidencia y, si fuera necesario, una **asignación**. Cada uno de los campos a rellenar tendrán como parámetros:
+Para crear una incidencia se deberá cumplimentar el documento asociado. En dicho documento habrá que poner en un primer momento un **identificador** de la incidencia, la **fecha de creación**, el **tipo**, el **creador** y el **impacto**. Además de esto, habrá que añadir una **descripción** de la incidencia y, si fuera necesario, una **asignación**. Cada uno de los campos a rellenar tendrán como parámetros:
 
 ### Identificador:
 Un nombre que permita identificar la secuencia, seguido en caso de que sea necesario de el ID y el _milestone_ donde afecte dicha incidencia.
@@ -12,15 +12,15 @@ Fecha en la que se crea dicha incidencia.
 ### Tipo:
 Identificador que permite conocer si dicha incidencia de debe a una nueva funcionalidad (**feature**), un error a solventar (**bug**) o es un agente externo (**external**). Una breve descripción de cada uno:
 
--**Feature**: implica una nueva funcionalidad. Dicha funcionalidad debe ser revisada en una reunión oficial dejando en el acta de dicha reunión la resolucion que ha dado el equipo sobre si se procederá o no implementarla y a quien asignarla. En caso de que  o haber tiempo suficiente para tratarla en una reunión oficial, se hablará en una extraoficial. 
-En la descripción de dicha incidencia, se explicará cual es la nueva funcionalidad, el motivo, los cambios a realizar y el módulo que afecta.
+-**Feature**: implica una nueva funcionalidad. Dicha funcionalidad debe ser revisada en una reunión oficial dejando en el acta de dicha reunión la resolución que ha dado el equipo sobre si se procederá o no implementarla y a quien asignarla. En caso de que  o haber tiempo suficiente para tratarla en una reunión oficial, se hablará en una extraoficial. 
+En la descripción de dicha incidencia, se explicará cuál es la nueva funcionalidad, el motivo, los cambios a realizar y el módulo que afecta.
 
 -**Bug**: implica un error en el código. Estos errores deberán ser solucionados de inmediato, por lo que se tratarán de forma extraoficial y se asignarán con rapidez a cualquier miembro del grupo disponible. 
 En la descripción de dicho bug, se hará una descripción del error, como reproducirlo, el comportamiento esperado, el entorno y cualquier información adicional necesaria.
 
--**External**: implica un problema externo a nuestro código o documentación. Al depender de sistemas externos, estos pueden no funcionar de la forma adecuada, por lo que el equipo buscará una solución a dichos problemas. Se discutirán en la reuniones oficiales y, en caso de que sean críticos, en extraoficiales, dejando cnstancia de la resolución por parte del equipo en el acta de la reunión. 
+-**External**: implica un problema externo a nuestro código o documentación. Al depender de sistemas externos, estos pueden no funcionar de la forma adecuada, por lo que el equipo buscará una solución a dichos problemas. Se discutirán en la reuniones oficiales y, en caso de que sean críticos, en extraoficiales, dejando constancia de la resolución por parte del equipo en el acta de la reunión. 
 
-La prioridad de las incidencias será: **external**, **bug**, **feature**; simepre teniendo en cuenta el **impacto** de dicha incidencia.
+La prioridad de las incidencias será: **external**, **bug**, **feature**; siempre teniendo en cuenta el **impacto** de dicha incidencia.
 
 ### Creador: 
 Persona que crea la incidencia.
@@ -42,7 +42,7 @@ Persona que deberá solventar la incidencia. El equipo discutirá quien debe de 
 
 
 ## Para cerrar una incidencia:
-Para cerrar una incidencia ya creada habrá que cumplimetar el documento con los campos **fecha de cierre**y **resolución**. Una vez hecho esto se notificará al equipo y este validará la solución dada. En caso de que quede conforme, será archivada y los cambios añadidos al trabajo conjunto. Una descripción de dichos campos:
+Para cerrar una incidencia ya creada habrá que cumplimetar el documento con los campos **fecha de cierre** y **resolución**. Una vez hecho esto se notificará al equipo y este validará la solución dada. En caso de que quede conforme, será archivada y los cambios añadidos al trabajo conjunto. Una descripción de dichos campos:
 
 ### Fecha de cierre:
 Fecha en la que se archiva la incidencia, estando esta ya revisada por el grupo y siendo este conforme,
