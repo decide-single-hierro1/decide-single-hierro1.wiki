@@ -34,10 +34,18 @@ Implica la relevancia de dicha incidencia: La clasificación será:
 
 -**Low**: incidencias de bajo impacto, en caso de no afectar de forma importante al trabajo podrán ignorarse. Se solucionarán las últimas.
 
-###Descripción: 
+### Descripción: 
 Resumen de dicha incidencia. En caso de que sea una **feature ** deberán incluir además cual es la nueva funcionalidad, el motivo, los cambios a realizar y el módulo que afecta. En caso de **bug** incluirá como reproducirlo, el comportamiento esperado, el entorno y cualquier información adicional necesaria. En caso de **external** se incluirá toda la información importante.
 
-### Asignación: persona que deberá solventar la incidencia. El equipo discutirá quien debe de ser asignado.
+### Asignación: 
+Persona que deberá solventar la incidencia. El equipo discutirá quien debe de ser asignado.
 
 
 ## Para cerrar una incidencia:
+Para cerrar una incidencia ya creada habrá que cumplimetar el documento con los campos **fecha de cierre**y **resolución**. Una vez hecho esto se notificará al equipo y este validará la solución dada. En caso de que quede conforme, será archivada y los cambios añadidos al trabajo conjunto. Una descripción de dichos campos:
+
+### Fecha de cierre:
+Fecha en la que se archiva la incidencia, estando esta arreglada y verificada o por el contrario ignorada.
+
+### Resolución:
+Solución propuesta por la persona asignada. Esta solución puede ser desde la creación de cambios en el proyecto hasta la decisión de no modificar nada, ya sea por falta de tiempo o herramientas para ello. Toda resolución deberá ser revisada por el equipo antes de ser archivada.
