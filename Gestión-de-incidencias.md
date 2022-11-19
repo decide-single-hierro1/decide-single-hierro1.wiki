@@ -1,4 +1,4 @@
-El procedimiento de gestion de incidencias permite recoger información sobre una petición de nueva funcionalidad, para resolver un fallo o cualquier tarea.
+El procedimiento de gestión de incidencias permite recoger información sobre una petición de nueva funcionalidad, para resolver un fallo o cualquier tarea.
 
 ## Para crear una incidencia:
 Para crear una incidencia se deberá cumplimentar el documento asociado. En dicho documento habrá que poner en un primer momento un **identificador** de la incidencia, la **fecha de creación**, el **tipo**, el **creador** y el **impacto**. Además de esto, habrá que añadir una **descripción** de la incidencia y, si fuera necesario, una **asignación**. Cada uno de los campos a rellenar tendrán como parámetros:
@@ -42,7 +42,7 @@ Persona que deberá solventar la incidencia. El equipo discutirá quien debe de 
 
 
 ## Para cerrar una incidencia:
-Para cerrar una incidencia ya creada habrá que cumplimetar el documento con los campos **fecha de cierre** y **resolución**. Una vez hecho esto se notificará al equipo y este validará la solución dada. En caso de que quede conforme, será archivada y los cambios añadidos al trabajo conjunto. Una descripción de dichos campos:
+Para cerrar una incidencia ya creada habrá que cumplimentar el documento con los campos **fecha de cierre** y **resolución**. Una vez hecho esto se notificará al equipo y este validará la solución dada. En caso de que quede conforme, será archivada y los cambios añadidos al trabajo conjunto. Una descripción de dichos campos:
 
 ### Fecha de cierre:
 Fecha en la que se archiva la incidencia, estando esta ya revisada por el grupo y siendo este conforme,
