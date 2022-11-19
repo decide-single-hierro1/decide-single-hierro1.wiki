@@ -13,6 +13,7 @@
     </tr>
   </thead>
   <tbody>
+
 ## Integración con otros equipos
 Nuestro equipo no se va a integrar con otros equipos siendo un trabajo único nuestro.
 
