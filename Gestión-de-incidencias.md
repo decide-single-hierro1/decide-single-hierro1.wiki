@@ -20,7 +20,7 @@ En la descripción de dicho bug, se hará una descripción del error, como repro
 
 -**External**: implica un problema externo a nuestro código o documentación. Al depender de sistemas externos, estos pueden no funcionar de la forma adecuada, por lo que el equipo buscará una solución a dichos problemas. Se discutirán en la reuniones oficiales y, en caso de que sean críticos, en extraoficiales, dejando cnstancia de la resolución por parte del equipo en el acta de la reunión. 
 
-La prioridad de las incidencias será: **external**, **bug**, **feature**; simepre teniendo en cuenta el **impacto **de dicha incidencia.
+La prioridad de las incidencias será: **external**, **bug**, **feature**; simepre teniendo en cuenta el **impacto** de dicha incidencia.
 
 ### Creador: 
 Persona que crea la incidencia.
