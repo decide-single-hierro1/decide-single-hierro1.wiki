@@ -9,7 +9,7 @@ Un nombre que permita identificar la secuencia, seguido en caso de que sea neces
 ### Fecha de creación:
 Fecha en la que se crea dicha incidencia.
 
-### Tipo
+### Tipo:
 Identificador que permite conocer si dicha incidencia de debe a una nueva funcionalidad (**feature**), un error a solventar (**bug**) o es un agente externo (**external**). Una breve descripción de cada uno:
 
 -**Feature**: implica una nueva funcionalidad. Dicha funcionalidad debe ser revisada en una reunión oficial dejando en el acta de dicha reunión la resolucion que ha dado el equipo sobre si se procederá o no implementarla y a quien asignarla. En caso de que  o haber tiempo suficiente para tratarla en una reunión oficial, se hablará en una extraoficial. 
@@ -22,9 +22,11 @@ En la descripción de dicho bug, se hará una descripción del error, como repro
 
 La prioridad de las incidencias será: **external**, **bug**, **feature**; simepre teniendo en cuenta el **impacto **de dicha incidencia.
 
-### Creador: persona que crea la incidencia.
+### Creador: 
+Persona que crea la incidencia.
 
-### Impacto: implica la relevancia de dicha incidencia: La clasificación será:
+### Impacto: 
+Implica la relevancia de dicha incidencia: La clasificación será:
 
 -**Critical**: incidencias de máxima prioridad. El equipo intentará solventarlas lo antes posible.
 
@@ -32,7 +34,8 @@ La prioridad de las incidencias será: **external**, **bug**, **feature**; simep
 
 -**Low**: incidencias de bajo impacto, en caso de no afectar de forma importante al trabajo podrán ignorarse. Se solucionarán las últimas.
 
-###Descripción: resumen de dicha incidencia. En caso de que sea una **feature ** deberán incluir además cual es la nueva funcionalidad, el motivo, los cambios a realizar y el módulo que afecta. En caso de **bug** incluirá como reproducirlo, el comportamiento esperado, el entorno y cualquier información adicional necesaria. En caso de **external** se incluirá toda la información importante.
+###Descripción: 
+Resumen de dicha incidencia. En caso de que sea una **feature ** deberán incluir además cual es la nueva funcionalidad, el motivo, los cambios a realizar y el módulo que afecta. En caso de **bug** incluirá como reproducirlo, el comportamiento esperado, el entorno y cualquier información adicional necesaria. En caso de **external** se incluirá toda la información importante.
 
 ### Asignación: persona que deberá solventar la incidencia. El equipo discutirá quien debe de ser asignado.
 
