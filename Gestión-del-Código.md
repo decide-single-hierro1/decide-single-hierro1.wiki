@@ -12,7 +12,7 @@ Se empleará el flujo de trabajo de **GitHub flow**.
     4. Una vez  integranda la _feature_ con la rama principal, se cerrará la rama.
 
 ### Nomenclatura de ramas
-Los nombres de las ramas se adherirán al siguiente formato: `<#issue id>-<descriptive-name>`
+Los nombres de las ramas se adherirán al siguiente formato: `<issue id>-<descriptive-name>`
 
 ### Política de commits
 Se harán commits atómicos, que permitan un historial de commits claro, legible y manejable. Cada commit deberá contener un único cambio autocontenido.
