@@ -17,7 +17,7 @@ Los nombres de las ramas se adherirán al siguiente formato: `<issue id>-<descri
 ### Política de commits
 Se harán commits atómicos, que permitan un historial de commits claro, legible y manejable. Cada commit deberá contener un único cambio autocontenido.
 
-El template de commits se define en el archivo `.gitmessage`. Puede configurarlo como el template predeterminado con el siguiente comando: n`git config --global commit.template ./.gitmessage`
+El template de commits se define en el archivo `.gitmessage`. Puede configurarlo como el template predeterminado con el siguiente comando: `git config --global commit.template ./.gitmessage`
 
 Los commits seguirán el siguiente formato:
 ```
