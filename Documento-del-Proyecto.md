@@ -13,6 +13,61 @@
     </tr>
   </thead>
   <tbody>
+  <tr>
+      <td>CARNERO VERGEL, MANUEL</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+ <tr>
+      <td>HIDALGO RODRÍGUEZ, JAVIER</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+ <tr>
+      <td>JORDANO DE CASTRO, IGNACIO</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+ <tr>
+      <td>MADROÑAL RODRÍGUEZ, FERNANDO</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+ <tr>
+      <td>RODRÍGUEZ FLORES, IGNACIO JOSÉ</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+ <tr>
+      <td>TOKOS MATAS ALBERTO ANTONIO</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
 </table>
 
 ## Integración con otros equipos
