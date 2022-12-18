@@ -20,7 +20,26 @@ En la descripción de dicho bug, se hará una descripción del error, como repro
 
 -**External**: implica un problema externo a nuestro código o documentación. Al depender de sistemas externos, estos pueden no funcionar de la forma adecuada, por lo que el equipo buscará una solución a dichos problemas. Se discutirán en la reuniones oficiales y, en caso de que sean críticos, en extraoficiales, dejando constancia de la resolución por parte del equipo en el acta de la reunión. 
 
+
 La prioridad de las incidencias será: **external**, **bug**, **feature**; siempre teniendo en cuenta el **impacto** de dicha incidencia.
+
+Además, otros tipos de incidencias de caracter secundario son:
+
+-**Documentation**: implica editar o añadir documentación sobre el proyecto. El objetivo de la documentación es facilitar el uso del proyecto explicando las funcionalidades o facilitar la implementación de la funcionalidad en cuestión.
+
+-**Duplicate**: implica que ya existe una incidencia similar a la que se ha creado. La etiquetada por tanto, no será contemplada.
+
+-**Enhancement**: implica una funcionalidad recién creada candidata a desarrollarse. Tras aprobarse, deberá ser cambiada a **Feature**.
+
+-**Good first issue**: implica una incidencia sencilla para empezar a trabajar.
+
+-**Help wanted**: implica una incidencia que requiere un numero mayor de recursos. Se debe indicar a los miembros del equipo que se requieran para resolver la incidencia.
+
+-**Invalid**: implica una incidencia descartada porque incumple los criterios de creación de incidencias.
+
+-**Question**: implica falta de conocimiento sobre la incidencia. Se debe de indicar junto a la incidencia las preguntas y dudas sobre las áreas de conocimiento de las cuales se requieren.
+
+-**Wontfix**: implica una incidencia que se va a ignorar.
 
 ### Creador: 
 Persona que crea la incidencia.
