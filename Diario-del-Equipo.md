@@ -20,3 +20,7 @@
 * Total de tiempo empleado en reuniones virtuales: 6 horas
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+
+## ACTA 2021-10-12
+* Asistentes: Ignacio José Rodriguez Flores, Alberto Antonio Tokos Matas, Fernando Madroñal Rodriguez, Ignacio Jordano de Castro, Javier Hidalgo Rodríguez, Manuel Carnero Vergel.
+* Acuerdos tomados: Acta Fundacional, creación de un repositorio en conjunto para el equipo, creación de una carpeta drive conjunta, acuerdo de mejora del módulo de Visualización.
