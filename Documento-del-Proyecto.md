@@ -74,6 +74,25 @@
 Nuestro equipo no se va a integrar con otros equipos siendo un trabajo único nuestro (single).
 
 # Resumen ejecutivo.
+La finalidad de este proyecto es la mejora e incrementación de las funcionalidades de la plataforma de votos electrónica Decide.
+Dentro de los distintos módulos que ofrece Decide (autenticación, censo, votación, cabina de votación, almacenamiento de votos, recuento/MixNet, Post-procesado, visualización de resultados), nuestro equipo se ha focalizado en la mejora e inclusión de nuevas funcionalidades del módulo de visualización.
+
+El procedimiento de visualización de los datos de las votaciones consiste en mostrar la información en tiempo real de estas detalladamente incluyendo gráficos. Nos hemos organizado de tal forma en la que proponemos una primera visualización que muestra un listado general de votaciones y varias gráficas con información relevante sobre estas, y otra propuesta en la que se expone, de forma más detallada, la información de una votación en concreto. Teniendo en cuenta estas dos propuestas la estructura a seguir durante el desarrollo del trabajo ha sido la siguiente:
+
+Una página que muestra un listado paginado de todas las votaciones creadas con sus respectivos identificadores, nombres, fecha de inicio y fin. Tanto el identificador como el nombre son enlaces a la votación en cuestión. En la parte superior de esta lista podemos observar un número que nos indica el total de votaciones realizadas.  Junto con esto, observamos dos gráficas que muestran el número de votaciones según estado (sin empezar, empezadas, finalizadas, cerradas) y el porcentaje de cada votación por estado, respectivamente.
+
+La segunda página muestra en detalle más información de una votación seleccionada. Se dispone de una gráfica que muestra el recuento de votos, así como las abstenciones de la votación.
+
+Además de esto, hemos implementado un bot en telegram y en discord, de modo que podemos visualizar los resultados de las votaciones por medio de comandos, así como las gráficas que mostramos en la aplicación. El funcionamiento del bot de telegram se basa en un sistema de comandos por el cual podemos tanto consultar los datos y resultados de todas las votaciones como los de una sola votación, así como suscribirnos a una votación para que se nos muestre el resultado de la misma a la hora de finalizar.
+
+En cuanto al bot de discord, podemos obtener los resultados de una votación indicando el ID de la misma, así como datos sobre las votaciones finalizadas o empezadas. Esta funcionalidad no ha sido mergeada a la rama master, debido a que el proyecto no consigue construirse si lo hacemos. Esto es debido a que para que el proyecto se inicie debe estar iniciado el bot. Por lo tanto, esta funcionalidad está implementada en una rama dedicada a ella.
+
+Ambos bots reutilizan los métodos de métricas creados para la implementación del dashboard general y del pintado de gráficas en el software de Decide. Los resultados de estos métodos son enviados a los bots por medio de APIs.
+
+Cada integrante del grupo se ha focalizado más en una parte distinta, para repartir equitativamente las labores del proyecto. 
+
+La tecnología utilizada principalmente para este desarrollo fue VueJs, un framework open source de Javascript con el cual hemos logrado desarrollar la interfaz de usuario a satisfacer.
+
 
 ## Descripción del sistema.
 
