@@ -182,6 +182,45 @@ En caso de un problema, error o conflicto importante que afecte al código del p
 ## Entorno de desarrollo.
 
 ## Ejercicio propuesta de cambio.
+### Seguimiento de archivos
+Se hará un seguimiento de todos los archivos con la excepción de logs, archivos del entorno local y archivos de configuración local.
+
+### Usage model
+Se empleará el flujo de trabajo de **GitHub flow**.
+* Se emplearán ramas para trabajar de forma aislada en la implementación de _issues_ y el desarrollo de nuevas funcionalidades. 
+* La versión en _master_ se mantendrá ejecutable en todo momento.
+* Una vez finalizado el desarrollo en una rama (y garantizada su estabilidad): 
+    1. Se actualizará con el contenido de _master_. 
+    2. Se resolverán los conflictos ocasionados en la rama. 
+    3. Se hará un _merge_ con _master_.
+    4. Una vez  integranda la _feature_ con la rama principal, se cerrará la rama.
+
+### Nomenclatura de ramas
+Los nombres de las ramas se adherirán al siguiente formato: `<issue id>-<descriptive-name>`
+
+### Política de commits
+Se harán commits atómicos, que permitan un historial de commits claro, legible y manejable. Cada commit deberá contener un único cambio autocontenido.
+
+El template de commits se define en el archivo `.gitmessage`. Puede configurarlo como el template predeterminado con el siguiente comando: `git config --global commit.template ./.gitmessage`
+
+Los commits seguirán el siguiente formato:
+```
+<type>: <subject> (50 char limit)
+
+<body> (not mandatory, 72 char limit)
+
+<commit co-authors> (if exists)
+```
+Valores permitidos para `<type>`:
+* `feat` (nueva funcionalidad)
+* `fix` (bug fix)
+* `docs` (cambios en la documentación)
+* `style` (cambios de formato, sin cambios funcionales)
+* `refactor`
+* `test` (añadir nuevos tests, sin cambios funcionales)
+* `chore` (cambios de configuración, etc.)  
+
+`<subject>` deberá estar escrito en imperativo y comenzar con mayúscula.
 ## Conclusiones y trabajo futuro.
 Durante el trabajo con la aplicación de Decide pensamos que ha sido una experiencia enriquecedora a nivel de equipo, ya que nos ha ayudado a poner en práctica técnicas para gestionar la configuración del proyecto de todo lo que vemos en las sesiones de prácticas y de teoría además de poner en práctica otras cosas que hemos aprendido en otras asignaturas.
 
