@@ -96,6 +96,36 @@ La tecnología utilizada principalmente para este desarrollo fue VueJs, un frame
 
 ## Descripción del sistema.
 
+### Resumen de cambios implementados
+El proyecto ha resultado en la ampliación de las funcionalidades del Módulo de Visualización. El subsistema en cuestión es el encargado de obtener los datos obtenidos tras el post procesado y representarlos de una manera gráfica y entendible, generando gráficas y tablas. 
+En su estado previo, el Módulo de Visualización se limitaba a proveer una visualización estática de los datos brutos de una votación concreta. Los cambios implementados durante el proyecto han consistido por una parte en la ampliación de las funciones y opciones de visualización en el Módulo de Visualización, y por otra parte en la creación de subsistemas adicionales que permitan la difusión de los datos y visualizaciones generados.
+
+En concreto: 
+* El Módulo de Visualización ahora permite la generación de gráficos y métricas conteniendo información general acerca de todas las votaciones, y la generación de gráficos y métricas conteniendo información sobre votaciones concretas. 
+* Adicionalmente, mediante un bot de Telegram se permite el acceso a estos gráficos y métricas por medio de comandos, y la subscripción para la recepción de actualizaciones de los resultados de votaciones. 
+* Se ha implementado un bot de Discord no integrado en master, pero funcional, que permite la obtención por medio de comandos de métricas sobre las votaciones. 
+* Por último, el sistema implementado es desplegable a través de Docker.
+
+### Descripción funcional
+
+* Visualizer: Calcular métricas de las votaciones, obtener gráficos de las votaciones, implementación de vistas mostrando el total de votaciones y su estado y mostrar la paginación de los votos totales. 
+* Telegram Bot: Integración de decide con telegram. Los comandos del bot permiten mostrar los datos de las votaciones o listar el total de votaciones en formato texto o mediante imagen, además de suscribirse y cancelar suscripción para ser o no notificado sobre una votación creada en el momento en el que finalice.
+* Discord Bot: Integración de decide con discord. Los comandos del bot permiten ver a través de la plataforma qué votaciones han sido empezadas y los resultados de una votación. Este módulo no está integrado con las otras funcionalidades puesto que no se ha encontrado forma de lanzar el bot fuera del entorno local.
+
+### Descripción arquitectónica
+
+* Visualizer: Los archivos modificados son ‘metrics.py’, ‘plots.py’, ‘urls.py’ y ‘views.py’. Desde metrics calcula las métricas de las votaciones, que son requeridas para implementar los gráficos a través de plots. Al hacer una petición, el archivo urls redirige a la vista requerida definida en el views. En el views, además, se le pasan los datos calculados por el plots y los manda sobre la plantilla html necesaria. Debido a los cambios en el urls para poder mostrar los datos generales, se han añadido archivos html al templates y se han modificado los existentes. En concreto, existen los templates ‘visualizer.html’, ‘all.html’ y ‘question/visualizer.html’
+* Telegram Bot: Se ha añadido el módulo telegram bot para la integración con la red social. En el documento telegrambot.py se definen los handlers usados para añadir los comandos reconocidos por el bot. Este documento requiere de los archivos metrics.py y plots.py del módulo de visualizer para mostrar los datos haciendo llamadas al bot mediante los comandos definidos. Además de esto, para el registro de suscripciones o su cancelación, es necesario modificar el ‘models.py’ del módulo para añadir una clase que relacione el id del chat de usuario desde donde se ha hecho la llamada al bot así como el id de la votación a la cual se acaba de suscribir.
+* Discord Bot: Se ha añadido el módulo bot para la integración con la plataforma. En dicho módulo, se define la implementación en el archivo bot.py, desde el cual se conecta a discord al ejecutarse y manda peticiones asíncronas a la vista requerida para cargarla sobre el canal de discord desde el cual se haya hecho la petición.
+
+### Relación con otros subsistemas
+
+Las métricas sobre las  votaciones generadas en el Módulo de Visualización, son accesibles desde otros módulos mediante la importación de metrics.py, o mediante el uso de peticiones http a la API creada en /visualizer, que da acceso a las funciones de metrics.py. Puesto que la generación de gráficos en la vista de visualizer se realiza mediante javascript, se precisa de la funcionalidad de plots.py para la generación de gráficos en otros módulos. 
+
+En Telegram Bot se integran los cambios de Visualizer al darse acceso a las métricas de metrics.py y los gráficos de plots.py mediante la implementación de Command Handlers. Estos permiten al usuario obtener mediante comandos resultados análogos a las funciones de ambos módulos, en un formato legible.
+De forma similar, en Discord Bot se integra parte de la información generada en Visualizer, en este caso accedida a través de peticiones http a la API en visualizer.
+
+
 ## Entorno de desarrollo.
 
 ## Ejercicio propuesta de cambio.
