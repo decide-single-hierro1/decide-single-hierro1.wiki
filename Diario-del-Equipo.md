@@ -49,4 +49,4 @@
 ## ACTA 2022-12-19
 * Asistentes: Ignacio José Rodriguez Flores, Alberto Antonio Tokos Matas, Fernando Madroñal Rodriguez, Ignacio Jordano de Castro, Javier Hidalgo Rodríguez, Manuel Carnero Vergel.
 * Acuerdos tomados: 
-> Complementación de la Wiki, preparación y Grabación de video explicativo, entrega del proyecto.
+* * Complementación de la Wiki, preparación y Grabación de video explicativo, entrega del proyecto.
