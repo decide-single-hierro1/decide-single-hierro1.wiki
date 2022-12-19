@@ -5,7 +5,7 @@
 * Curso: Evolución y gestión de la configuración
 
 # Miembros del grupo 
-* CARNERO VERGEL, MANUEL
+* [CARNERO VERGEL, MANUEL](https://github.com/mancarver1)
 * [HIDALGO RODRÍGUEZ, JAVIER](https://github.com/javhidrod8)
 * [JORDANO DE CASTRO, IGNACIO](https://github.com/IJordano)
 * [MADROÑAL RODRÍGUEZ, FERNANDO](https://github.com/fermadrod)
