@@ -181,6 +181,45 @@ En caso de un problema, error o conflicto importante que afecte al código del p
 
 ## Entorno de desarrollo.
 
+Para conseguir y llevar a cabo el proyecto, todos los miembros tuvieron varias alternativas, pero se decidió por unanimidad utilizar Visual Studio Code, en concreto la versión 1.61.2 en los equipos. El despliegue como tal ha sido gestionado de varias formas, ya que uno de los integrantes ha usado MacOS 12.1, cuatro de los integrantes han usado Ubuntu, con la versión 20.04.3 LTS ambos tienen incorporados gestión por SSH en los terminales y un integrante ha usado Debian 9.
+
+Para desplegar la aplicación deberemos tener instalado Ubuntu o MacOS en el caso de tenerlo y se deben cumplir una serie de requisitos y pasos para que funcione de forma correcta, o en el caso de ser necesario una máquina virtual donde ejecutar Ubuntu.
+Hemos utilizado Visual Studio Code para la implementación de las funcionalidades y el desarrollo del proyecto. Debemos tener instalado Docker para que se ejecute Decide.
+
+Visual Studio Code: https://code.visualstudio.com/ Ubuntu: https://ubuntu.com/download VirtualBox: https://www.virtualbox.org/ Docker: https://www.docker.com/
+
+Cómo Comenzar: 1- Hacemos un git clone desde la terminal a git clone https://github.com/decide-single-hierro1/decide-single-hierro1.git 2- Desde la terminal entramos al directorio creado, entramos a la carpeta decide y una vez allí nos metemos en la carpeta docker. 3- Ejecutamos el siguiente comando: docker compose up. Esperamos a que se complete el proceso. 4- Para crear por primera vez un usuario admin en la terminal estando en la carpeta de decide ejecutamos el siguiente comando: docker exec -it $(docker ps -q -f name=decide_web) /bin/sh y luego en ejecutamos en /app/decide # ./manage.py createsuperuser. Nos pedira una serie de datos, teniendo que introducir como usuario: admin y contraseña pondremos complexpassword, adicional a esto también nos pedirá que se introduzca un correo electrónico. Una vez realizados los siguientes procesos deberemos hacer un exit en la consola. Este apartado solo se tendrá que realizar la primera vez que se realice el despliegue, no siendo necesario para futuros despliegues en la misma máquina.
+
+Con ello ya habríamos realizado el despliegue de decide corriendo en docker, estando la aplicación lista para su uso y desplegado, siendo accesible desde la dirección http://localhost:8000/admin . Ahí, podremos entrar con el usuario creado anteriormente (Usuario: admin, Contraseña:complexpassword) o con otro usuario que hayamos creado.
+
+Por otro lado, la aplicación como hemos dicho la desplegamos únicamente con Docker, que automatiza el despliegue de aplicaciones dentro de los contenedores de software. Aprendimos a desplegar la aplicación con Docker en la práctica 4 (Despliegue de aplicaciones: Contenedores). Para poder hacerlo podemos instalarlo directamente desde la web de docker indicada anteriormente, pero si queremos realizarlo desde la terminal, previamente deberemos realizar su instalación siguiendo los siguientes pasos: 1- Desinstalamos las versiones antiguas: sudo apt-get remove docker docker-engine docker.io containerd runc 2- Hacemos sudo apt-get update 3- Instalamos las dependencias: sudo apt-get install
+
+apt-transport-https
+
+ca-certificates
+
+curl
+
+gnupg-agent
+
+software-properties-common 
+4- Nos instalamos la llave: curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add - 
+
+5- Añadimos el repositorio: sudo add-apt-repository
+
+"deb [arch=amd64] https://download.docker.com/linux/ubuntu
+
+$(lsb_release -cs)
+
+stable" 
+6- Realizamos un sudo apt-get update
+
+7- Instalamos Docker: sudo apt-get install docker-ce docker-ce-cli containerd.io 
+
+8- Instalamos Docker-compose con : sudo apt-get install docker-compose 
+
+9-A continuación añadimos el usuario a docker: sudo usermod -aG docker $USER
+
 ## Ejercicio propuesta de cambio.
 ### Seguimiento de archivos
 Se hará un seguimiento de todos los archivos con la excepción de logs, archivos del entorno local y archivos de configuración local.
