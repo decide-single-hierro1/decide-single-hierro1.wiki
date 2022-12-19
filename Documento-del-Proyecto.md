@@ -71,7 +71,7 @@
 </table>
 
 ## Integración con otros equipos
-Nuestro equipo no se va a integrar con otros equipos siendo un trabajo único nuestro.
+Nuestro equipo no se va a integrar con otros equipos siendo un trabajo único nuestro (single).
 
 # Resumen ejecutivo.
 
