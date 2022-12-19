@@ -7,7 +7,7 @@
 # Miembros del grupo 
 * CARNERO VERGEL, MANUEL
 * [HIDALGO RODRÍGUEZ, JAVIER](https://github.com/javhidrod8)
-* JORDANO DE CASTRO, IGNACIO
-* [MADROÑAL RODRÍGUEZ, FERNANDOhttps://github.com/fermadrod)
+* [JORDANO DE CASTRO, IGNACIO](https://github.com/IJordano)
+* [MADROÑAL RODRÍGUEZ, FERNANDO](https://github.com/fermadrod)
 * [RODRÍGUEZ FLORES, IGNACIO JOSÉ](https://github.com/ignrodflo)
-* TOKOS MATAS ALBERTO ANTONIO
+* [TOKOS MATAS ALBERTO ANTONIO](https://github.com/albert011)
