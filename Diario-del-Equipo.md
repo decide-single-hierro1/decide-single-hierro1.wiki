@@ -23,20 +23,34 @@
 
 ## ACTA 2022-10-12
 * Asistentes: Ignacio José Rodriguez Flores, Alberto Antonio Tokos Matas, Fernando Madroñal Rodriguez, Ignacio Jordano de Castro, Javier Hidalgo Rodríguez, Manuel Carnero Vergel.
-* Acuerdos tomados: Acta Fundacional, creación de un repositorio en conjunto para el equipo, creación de una carpeta drive conjunta, acuerdo de mejora del módulo de Visualización.
+* Acuerdos tomados: 
+* * Acta Fundacional. 
+* *Creación de un repositorio en conjunto para el equipo.
+* *Creación de una carpeta drive conjunta.
+* *Acuerdo de mejora del módulo de Visualización.
 
 ## ACTA 2022-10-18
 * Asistentes: Ignacio José Rodriguez Flores, Alberto Antonio Tokos Matas, Fernando Madroñal Rodriguez, Ignacio Jordano de Castro, Javier Hidalgo Rodríguez, Manuel Carnero Vergel.
-* Acuerdos tomados: Estado actual del proyecto, mejoras tras M1, definición del despliegue e incrementos para M2.
+* Acuerdos tomados: 
+* * Estado actual del proyecto
+* * Mejoras tras M1.
+* *Definición del despliegue e incrementos para M2.
 
 ## ACTA 2022-11-2
 * Asistentes: Ignacio José Rodriguez Flores, Alberto Antonio Tokos Matas, Fernando Madroñal Rodriguez, Ignacio Jordano de Castro, Javier Hidalgo Rodríguez, Manuel Carnero Vergel.
-* Acuerdos tomados: Estado actual del proyecto, reparto de tareas para el proyecto.
+* Acuerdos tomados: 
+* * Estado actual del proyecto
+* * Reparto de tareas para el proyecto.
 
 
 ## ACTA 2022-11-16
 * Asistentes: Ignacio José Rodriguez Flores, Alberto Antonio Tokos Matas, Fernando Madroñal Rodriguez, Ignacio Jordano de Castro, Javier Hidalgo Rodríguez, Manuel Carnero Vergel.
-* Acuerdos tomados: Cambios sobre los módulos a modificar en el proyecto, definición de esquema de Issues, formato de la Wiki, metodología de despliegue, cumplimentación del Formulario M2.
+* Acuerdos tomados: 
+* * Cambios sobre los módulos a modificar en el proyecto.
+* * Definición de esquema de Issues.
+* * Formato de la Wiki.
+* * Metodología de despliegue.
+* * Cumplimentación del Formulario M2.
 
 ## ACTA 2022-12-3
 * Asistentes: Ignacio José Rodriguez Flores, Alberto Antonio Tokos Matas, Fernando Madroñal Rodriguez, Ignacio Jordano de Castro, Javier Hidalgo Rodríguez, Manuel Carnero Vergel.
@@ -46,11 +60,11 @@
 * Asistentes: Ignacio José Rodriguez Flores, Alberto Antonio Tokos Matas, Fernando Madroñal Rodriguez, Ignacio Jordano de Castro, Javier Hidalgo Rodríguez, Manuel Carnero Vergel.
 * Acuerdos tomados: 
 * * Cerrado de Issues y mergeo de ramas a master
-* *Testeo de pruebas
+* * Testeo de pruebas
 
 ## ACTA 2022-12-19
 * Asistentes: Ignacio José Rodriguez Flores, Alberto Antonio Tokos Matas, Fernando Madroñal Rodriguez, Ignacio Jordano de Castro, Javier Hidalgo Rodríguez, Manuel Carnero Vergel.
 * Acuerdos tomados: 
- * Complementación de la Wiki. 
- * Preparación y Grabación de video explicativo. 
- * Entrega del proyecto.
+ ** Complementación de la Wiki. 
+ ** Preparación y Grabación de video explicativo. 
+ ** Entrega del proyecto.
