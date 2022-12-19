@@ -21,7 +21,5 @@
 | Tokos Matas, Alberto Antonio  | 10          	|
 
 ## Enlaces de interés:
-* Repositorio de código:
-* Sistema desplegado:
-* Travis CI:
-* Codacy::
+* Repositorio de código: https://github.com/decide-single-hierro1/decide-single-hierro1
+* Codacy: https://app.codacy.com/gh/decide-single-hierro1/decide-single-hierro1/dashboard
