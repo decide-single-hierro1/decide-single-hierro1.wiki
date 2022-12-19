@@ -67,4 +67,4 @@ Para cerrar una incidencia ya creada habrá que cumplimentar el documento con lo
 Fecha en la que se archiva la incidencia, estando esta ya revisada por el grupo y siendo este conforme,
 
 ### Resolución:
-Solución propuesta por la persona asignada. Esta solución puede ser desde la creación de cambios en el proyecto hasta la decisión de no modificar nada, ya sea por falta de tiempo o herramientas para ello. Toda resolución deberá ser revisada por el equipo antes de ser archivada.
+Solución propuesta por la persona asignada. Esta solución será siempre la requerida por la incidencia. En caso de que no sea resuelta, deberá etiquetarse dicha incidencia con la etiqueta **wontfix**
