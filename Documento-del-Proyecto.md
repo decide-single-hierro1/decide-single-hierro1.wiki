@@ -80,3 +80,9 @@ Nuestro equipo no se va a integrar con otros equipos siendo un trabajo único nu
 ## Entorno de desarrollo.
 
 ## Ejercicio propuesta de cambio.
+## Conclusiones y trabajo futuro.
+Durante el trabajo con la aplicación de Decide pensamos que ha sido una experiencia enriquecedora a nivel de equipo, ya que nos ha ayudado a poner en práctica técnicas para gestionar la configuración del proyecto de todo lo que vemos en las sesiones de prácticas y de teoría además de poner en práctica otras cosas que hemos aprendido en otras asignaturas.
+Sin embargo, para aprender a gestionar esta configuración, hemos tenido que usar la aplicación Decide, que usa el framework Django, lo que nos ha supuesto un sobreesfuerzo a la hora de invertir una gran cantidad de tiempo investigando en su uso, desarrollo y el adaptarnos a este entorno, so solo para configurarlo con los requisitos que están un poco desactualizados, sino por cómo se tiene que hacer el despliegue y las distintas integraciones.
+También, pensamos que es esta es una asignatura muy útil, ya que en la carrera se nos enseña mayoritariamente a programar, pero se deja un poco de lado esta gestión de la aplicación que tanto se pide en el mercado laboral en los puestos de integración continua, además del hacernos trabajar no solo con nuestro equipo, sino también con los otros equipos, siendo un acercamiento mayor a lo que es el mercado laboral. 
+Por otra parte, hemos visto que la carga de trabajo de la asignatura se centra sobre todo al final y que debería estar más repartida en el tiempo.
+Por último, también hemos aprendido el manejo y uso de nuevas herramientas que pensamos que nos beneficia enormemente a la hora de realizar otras aplicaciones, ya que nos ahorrará problemas y facilitará la detección de problemas tanto de código, como organizativo.
