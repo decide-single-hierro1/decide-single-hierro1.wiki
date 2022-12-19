@@ -11,3 +11,12 @@
 * [MADROÑAL RODRÍGUEZ, FERNANDO](https://github.com/fermadrod)
 * [RODRÍGUEZ FLORES, IGNACIO JOSÉ](https://github.com/ignrodflo)
 * [TOKOS MATAS ALBERTO ANTONIO](https://github.com/albert011)
+
+# Resumen de total de reuniones empleadas en el equipo
+* Total de reuniones: 9
+* Total de reuniones presenciales: 2
+* Total de reuniones virtuales: 5
+* Total de tiempo empleado en reuniones presenciales: 3 horas
+* Total de tiempo empleado en reuniones virtuales: 6 horas
+
+# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
