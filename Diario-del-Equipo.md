@@ -25,16 +25,16 @@
 * Asistentes: Ignacio José Rodriguez Flores, Alberto Antonio Tokos Matas, Fernando Madroñal Rodriguez, Ignacio Jordano de Castro, Javier Hidalgo Rodríguez, Manuel Carnero Vergel.
 * Acuerdos tomados: 
 * * Acta Fundacional. 
-* *Creación de un repositorio en conjunto para el equipo.
-* *Creación de una carpeta drive conjunta.
-* *Acuerdo de mejora del módulo de Visualización.
+* * Creación de un repositorio en conjunto para el equipo.
+* * Creación de una carpeta drive conjunta.
+* * Acuerdo de mejora del módulo de Visualización.
 
 ## ACTA 2022-10-18
 * Asistentes: Ignacio José Rodriguez Flores, Alberto Antonio Tokos Matas, Fernando Madroñal Rodriguez, Ignacio Jordano de Castro, Javier Hidalgo Rodríguez, Manuel Carnero Vergel.
 * Acuerdos tomados: 
 * * Estado actual del proyecto
 * * Mejoras tras M1.
-* *Definición del despliegue e incrementos para M2.
+* * Definición del despliegue e incrementos para M2.
 
 ## ACTA 2022-11-2
 * Asistentes: Ignacio José Rodriguez Flores, Alberto Antonio Tokos Matas, Fernando Madroñal Rodriguez, Ignacio Jordano de Castro, Javier Hidalgo Rodríguez, Manuel Carnero Vergel.
@@ -54,7 +54,9 @@
 
 ## ACTA 2022-12-3
 * Asistentes: Ignacio José Rodriguez Flores, Alberto Antonio Tokos Matas, Fernando Madroñal Rodriguez, Ignacio Jordano de Castro, Javier Hidalgo Rodríguez, Manuel Carnero Vergel.
-* Acuerdos tomados: Estado actual del proyecto, resolución de dudas y conflictos en las ramas.
+* Acuerdos tomados: 
+* * Estado actual del proyecto
+* * Resolución de dudas y conflictos en las ramas.
 
 ## ACTA 2022-12-17
 * Asistentes: Ignacio José Rodriguez Flores, Alberto Antonio Tokos Matas, Fernando Madroñal Rodriguez, Ignacio Jordano de Castro, Javier Hidalgo Rodríguez, Manuel Carnero Vergel.
