@@ -64,7 +64,7 @@
 * * Cerrado de Issues y mergeo de ramas a master
 * * Testeo de pruebas
 
-## ACTA 2022-12-19
+## ACTA 2022-12-18
 * Asistentes: Ignacio José Rodriguez Flores, Alberto Antonio Tokos Matas, Fernando Madroñal Rodriguez, Ignacio Jordano de Castro, Javier Hidalgo Rodríguez, Manuel Carnero Vergel.
 * Acuerdos tomados: 
 * * Complementación de la Wiki. 
