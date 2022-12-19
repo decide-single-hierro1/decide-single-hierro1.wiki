@@ -9,10 +9,15 @@
 |--------	|-------------	|
 
 | Madroñal Rodríguez, Fernando	| 10          	|
+
 | Carnero Vergel, Manuel  | 10          	|
+
 | Hidalgo Rodríguez, Javier | 10          	|
+
 | Jordano de Castro, Ignacio  | 10          	|
-| Rodríguez Flores, Ignacio José  | 10          	|
+
+| Rodríguez Flores, Ignacio José  | 10          |
+
 | Tokos Matas, Alberto Antonio  | 10          	|
 
 ## Enlaces de interés:
